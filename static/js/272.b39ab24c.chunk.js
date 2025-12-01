@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkportfolio=self.webpackChunkportfolio||[]).push([[272],{272:(s,l,i)=>{i.r(l),i.d(l,{default:()=>a});var e=i(579);const a=()=>(0,e.jsxs)("section",{id:"skills",className:"skills",children:[(0,e.jsx)("h2",{children:"Skills"}),(0,e.jsx)("div",{className:"skills-list",children:["HTML","CSS","JavaScript","React","Node.js"].map((s,l)=>(0,e.jsx)("span",{className:"skill",children:s},l))})]})}}]);
+//# sourceMappingURL=272.b39ab24c.chunk.js.map

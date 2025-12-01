@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkportfolio=self.webpackChunkportfolio||[]).push([[850],{850:(e,s,r)=>{r.r(s),r.d(s,{default:()=>i});var t=r(579);const i=()=>(0,t.jsx)("section",{id:"resume",style:{padding:"4rem 2rem",textAlign:"center"},children:(0,t.jsx)("h2",{children:"Resume"})})}}]);
+//# sourceMappingURL=850.2913e7fa.chunk.js.map
